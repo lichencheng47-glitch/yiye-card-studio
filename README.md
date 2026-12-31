@@ -2,7 +2,9 @@
 
 一个免费的文字卡片工坊：选一种风格，写下句子，生成一张 1080p 高清卡片。
 
-**在线使用**：<https://lichencheng47-glitch.github.io/yiye-card-studio/>
+**在线使用**：<https://yiye.maozi.run/>
+
+旧地址 <https://lichencheng47-glitch.github.io/yiye-card-studio/> 保留作备份。
 
 ## 功能
 
@@ -25,7 +27,7 @@
 
 - 纯原生 HTML / CSS / JavaScript + Canvas 2D，无第三方运行时依赖
 - 单文件成品 `index.html`（字体、样式、脚本与二维码全部内嵌，约 830 KB）
-- GitHub Pages 托管；`og.jpg` 为社交分享预览图；`sitemap.xml` 提交搜索引擎
+- 帽子云静态托管（`yiye.maozi.run`），国内访问；`og.jpg` 为社交分享预览图；`sitemap.xml` 提交搜索引擎
 - 文案、主题和交互源码在本地工作区；本仓库只保留线上成品
 
 ## 隐私
